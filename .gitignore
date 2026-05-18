@@ -1,0 +1,6 @@
+pycuda-env/
+__pycache__/
+*.pyc
+*.jpg
+*.png
+*.jpeg
